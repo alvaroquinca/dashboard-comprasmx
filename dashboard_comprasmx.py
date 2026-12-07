@@ -1,5 +1,5 @@
 """
-Dashboard de Integridad en Contrataciones Públicas - ComprasMX 2026 | datos: 2026-12-04
+Dashboard de Integridad en Contrataciones Públicas - ComprasMX 2026 | datos: 2026-12-07
 Álvaro Quintero Casillas | División de Monitoreo de la Integridad Institucional | IMSS
 
 Instrucciones:
