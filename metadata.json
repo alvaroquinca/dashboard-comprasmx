@@ -2,41 +2,41 @@
   "contratos_comprasmx_2026.csv": {
     "descripcion": "Contratos ComprasMX / CompraNet",
     "fuente": "https://upcp-cnetservicios.buengobierno.gob.mx/norah/documentos/recursos/lck/expedientes/obtener/Contratos_ComprasMX_2026.csv",
-    "actualizado": "2026-12-08 09:01",
-    "filas": 14065,
-    "filas_fuente": 95761,
+    "actualizado": "2026-12-09 09:01",
+    "filas": 14084,
+    "filas_fuente": 96074,
     "columnas": 22,
-    "bytes_fuente": 115136795
+    "bytes_fuente": 115495735
   },
   "contratos_comprasmx_2025.csv": {
     "descripcion": "Contratos ComprasMX / CompraNet",
     "fuente": "https://upcp-cnetservicios.buengobierno.gob.mx/norah/documentos/recursos/lck/expedientes/obtener/Contratos_ComprasMX_2025.csv",
-    "actualizado": "2026-12-08 09:02",
+    "actualizado": "2026-12-09 09:02",
     "filas": 18786,
-    "filas_fuente": 129218,
+    "filas_fuente": 129221,
     "columnas": 22,
-    "bytes_fuente": 157962827
+    "bytes_fuente": 157969848
   },
   "contratos_compranet_2024.csv": {
     "descripcion": "Contratos ComprasMX / CompraNet",
     "fuente": "https://upcp-cnetservicios.buengobierno.gob.mx/norah/documentos/recursos/lck/expedientes/obtener/Contratos_CompraNet_2024.csv",
-    "actualizado": "2026-12-08 09:03",
+    "actualizado": "2026-12-09 09:03",
     "filas": 44037,
     "filas_fuente": 146518,
     "columnas": 22,
-    "bytes_fuente": 170528696
+    "bytes_fuente": 170528923
   },
   "Listado_completo_69-B.csv": {
     "descripcion": "Listado contribuyentes Art. 69-B CFF (EFOS) — SAT",
     "fuente": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGAFF/Listado_completo_69-B.csv",
-    "actualizado": "2026-12-08 09:03",
+    "actualizado": "2026-12-09 09:04",
     "filas": 15126,
     "columnas": 3
   },
   "AnaliticaPreciosUnitarios.xlsx": {
     "descripcion": "Analítica de Precios Unitarios — DMII IMSS",
     "fuente": "local",
-    "actualizado": "2026-12-08 09:03",
+    "actualizado": "2026-12-09 09:04",
     "filas": 27200,
     "columnas": 28
   },
