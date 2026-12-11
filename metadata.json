@@ -2,7 +2,7 @@
   "contratos_comprasmx_2026.csv": {
     "descripcion": "Contratos ComprasMX / CompraNet",
     "fuente": "https://upcp-cnetservicios.buengobierno.gob.mx/norah/documentos/recursos/lck/expedientes/obtener/Contratos_ComprasMX_2026.csv",
-    "actualizado": "2026-12-10 09:00",
+    "actualizado": "2026-12-11 09:03",
     "filas": 14115,
     "filas_fuente": 96426,
     "columnas": 22,
@@ -11,32 +11,32 @@
   "contratos_comprasmx_2025.csv": {
     "descripcion": "Contratos ComprasMX / CompraNet",
     "fuente": "https://upcp-cnetservicios.buengobierno.gob.mx/norah/documentos/recursos/lck/expedientes/obtener/Contratos_ComprasMX_2025.csv",
-    "actualizado": "2026-12-10 09:01",
+    "actualizado": "2026-12-11 09:04",
     "filas": 18786,
-    "filas_fuente": 129236,
+    "filas_fuente": 129280,
     "columnas": 22,
-    "bytes_fuente": 157994543
+    "bytes_fuente": 158051837
   },
   "contratos_compranet_2024.csv": {
     "descripcion": "Contratos ComprasMX / CompraNet",
     "fuente": "https://upcp-cnetservicios.buengobierno.gob.mx/norah/documentos/recursos/lck/expedientes/obtener/Contratos_CompraNet_2024.csv",
-    "actualizado": "2026-12-10 09:02",
+    "actualizado": "2026-12-11 09:05",
     "filas": 44037,
     "filas_fuente": 146522,
     "columnas": 22,
-    "bytes_fuente": 170534313
+    "bytes_fuente": 170534760
   },
   "Listado_completo_69-B.csv": {
     "descripcion": "Listado contribuyentes Art. 69-B CFF (EFOS) — SAT",
     "fuente": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGAFF/Listado_completo_69-B.csv",
-    "actualizado": "2026-12-10 09:02",
+    "actualizado": "2026-12-11 09:05",
     "filas": 15126,
     "columnas": 3
   },
   "AnaliticaPreciosUnitarios.xlsx": {
     "descripcion": "Analítica de Precios Unitarios — DMII IMSS",
     "fuente": "local",
-    "actualizado": "2026-12-10 09:03",
+    "actualizado": "2026-12-11 09:06",
     "filas": 27200,
     "columnas": 28
   },
