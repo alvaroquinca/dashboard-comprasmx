@@ -2,43 +2,41 @@
   "contratos_comprasmx_2026.csv": {
     "descripcion": "Contratos ComprasMX / CompraNet",
     "fuente": "https://upcp-cnetservicios.buengobierno.gob.mx/norah/documentos/recursos/lck/expedientes/obtener/Contratos_ComprasMX_2026.csv",
-    "actualizado": "2026-12-11 09:21",
-    "filas": 14167,
-    "filas_fuente": 96876,
+    "actualizado": "2026-12-14 09:01",
+    "filas": 14221,
+    "filas_fuente": 97330,
     "columnas": 22,
-    "bytes_fuente": 116404076
+    "bytes_fuente": 116949215
   },
   "contratos_comprasmx_2025.csv": {
     "descripcion": "Contratos ComprasMX / CompraNet",
     "fuente": "https://upcp-cnetservicios.buengobierno.gob.mx/norah/documentos/recursos/lck/expedientes/obtener/Contratos_ComprasMX_2025.csv",
-    "actualizado": "2026-12-11 09:04",
+    "actualizado": "2026-12-14 09:02",
     "filas": 18786,
-    "filas_fuente": 129280,
+    "filas_fuente": 129286,
     "columnas": 22,
-    "bytes_fuente": 158051837,
-    "verificado": "2026-12-11 09:21"
+    "bytes_fuente": 158070368
   },
   "contratos_compranet_2024.csv": {
     "descripcion": "Contratos ComprasMX / CompraNet",
     "fuente": "https://upcp-cnetservicios.buengobierno.gob.mx/norah/documentos/recursos/lck/expedientes/obtener/Contratos_CompraNet_2024.csv",
-    "actualizado": "2026-12-11 09:05",
+    "actualizado": "2026-12-14 09:03",
     "filas": 44037,
     "filas_fuente": 146522,
     "columnas": 22,
-    "bytes_fuente": 170534760,
-    "verificado": "2026-12-11 09:21"
+    "bytes_fuente": 170535004
   },
   "Listado_completo_69-B.csv": {
     "descripcion": "Listado contribuyentes Art. 69-B CFF (EFOS) — SAT",
     "fuente": "https://wu1agsprosta001.blob.core.windows.net/agsc-publicaciones/Datos_abiertos/Documents_AGAFF/Listado_completo_69-B.csv",
-    "actualizado": "2026-12-11 09:21",
+    "actualizado": "2026-12-14 09:03",
     "filas": 15126,
     "columnas": 3
   },
   "AnaliticaPreciosUnitarios.xlsx": {
     "descripcion": "Analítica de Precios Unitarios — DMII IMSS",
     "fuente": "local",
-    "actualizado": "2026-12-11 09:22",
+    "actualizado": "2026-12-14 09:03",
     "filas": 27200,
     "columnas": 28
   },
